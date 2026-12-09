@@ -1,9 +1,9 @@
 {
-  "name": "AllForU",
+  "name": "Shahinurs Player",
   "description": "MovieBox, Netflix, Hotstar & Prime Video \u2014 all in one",
   "manifestVersion": 1,
   "pluginLists": [
-    "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/builds/plugins.json"
+    "https://raw.githubusercontent.com/shahinurislamsani/myplayer/refs/heads/main/plugins.json"
   ],
   "iconUrl": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/main/allforu-logo.jpg"
 }
