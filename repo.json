@@ -1,9 +1,9 @@
 {
   "name": "Shahinurs Player",
-  "description": "MovieBox, Netflix, Hotstar & Prime Video \u2014 all in one",
+  "description": "A High Decoder IPTV Player for Cloudstream",
   "manifestVersion": 1,
   "pluginLists": [
     "https://raw.githubusercontent.com/shahinurislamsani/myplayer/refs/heads/main/plugins.json"
   ],
-  "iconUrl": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/main/allforu-logo.jpg"
+  "iconUrl": "https://raw.githubusercontent.com/shahinurislamsani/myplayer/refs/heads/main/file_0000000001148211b8186be58d1e09c6.png"
 }
